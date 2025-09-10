@@ -1,0 +1,175 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 450px;
+    margin-bottom: 2rem;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+.date-picker {
+    flex-grow: 1;
+    text-align: left;
+}
+
+.date-picker-wrapper {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.leap-year-info {
+    display: block;
+    text-align: left;
+    font-size: 0.85rem;
+    color: #6c757d;
+    min-height: 1em;
+    margin-bottom: 0.25rem;
+}
+
+.day-of-week-info {
+    display: block;
+    text-align: left;
+    font-size: 0.9rem;
+    font-weight: 500;
+    min-height: 1em;
+    margin-bottom: 1.2rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-weight: 500;
+}
+
+input[type="date"], .date-input-full {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+.date-input-full {
+    margin-top: 0.5rem;
+}
+
+.days-input {
+    text-align: left;
+    margin-top: 1rem;
+}
+
+.days-input input[type="number"] {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+.operation-btns {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.op-btn {
+    flex-grow: 1;
+    font-weight: bold;
+}
+
+.today-btn {
+    padding: 0.6rem 0.8rem;
+    background-color: #6c757d;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+}
+
+.today-btn:hover { background-color: #5a6268; }
+
+#calcularBtn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-top: 1rem;
+    width: 100%;
+}
+
+#calcularBtn:hover {
+    background-color: #0056b3;
+}
+
+#restarBtn {
+    background-color: #ffc107;
+    color: #212529;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+#restarBtn:hover { background-color: #e0a800; }
+
+#sumarBtn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+#sumarBtn:hover { background-color: #218838; }
+
+#resultado, #resultadoOperacion {
+    margin-top: 1.5rem;
+    min-height: 1.5em;
+}
+
+#resultadoTotalDias {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #28a745;
+}
+
+#resultadoDetallado {
+    font-size: 1rem;
+    font-weight: normal;
+    color: #333;
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Fechas</title>
+
+    <!-- Meta tags para PWA y móviles -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Calculadora Fechas">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Calculadora Fechas">
+    <meta name="theme-color" content="#007bff">
+
+    <!-- Iconos para "Añadir a pantalla de inicio" -->
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Calculadora de Intervalo Entre Fechas</h1>
+        
+        <div class="date-picker-wrapper">
+            <div class="date-picker">
+                <label for="fechaA">Fecha de Inicio:</label>
+                <input type="date" id="fechaA">
+            </div>
+            <button class="today-btn" data-target="fechaA">Hoy</button>
+        </div>
+        <small id="bisiestoA" class="leap-year-info"></small>
+        <small id="diaSemanaA" class="day-of-week-info"></small>
+        
+        <div class="date-picker-wrapper">
+            <div class="date-picker">
+                <label for="fechaB">Fecha de Fin:</label>
+                <input type="date" id="fechaB">
+            </div>
+            <button class="today-btn" data-target="fechaB">Hoy</button>
+        </div>
+        <small id="bisiestoB" class="leap-year-info"></small>
+        <small id="diaSemanaB" class="day-of-week-info"></small>
+        
+        <button id="calcularBtn">Calcular Intervalo</button>
+        
+        <div id="resultado" class="resultado-wrapper">
+            <p id="resultadoTotalDias"></p>
+            <p id="resultadoDetallado"></p>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>Sumar o Restar Días</h1>
+        <div class="date-picker">
+            <label for="fechaBase">Fecha Base:</label>
+            <input type="date" id="fechaBase">
+        </div>
+        <div class="days-input">
+            <label for="diasOperacion">Número de días:</label>
+            <input type="number" id="diasOperacion" min="0" value="1">
+        </div>
+        <div class="operation-btns">
+            <button id="restarBtn" class="op-btn">Restar</button>
+            <button id="sumarBtn" class="op-btn">Sumar</button>
+        </div>
+        <p id="resultadoOperacion"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
